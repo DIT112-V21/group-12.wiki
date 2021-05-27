@@ -11,7 +11,7 @@ Functional Requirement: The car shall be able to steer incrementally in differen
 
 &nbsp;
 
-Non-Functional Requirement: The car shall respond to any given input within a second.
+Non-Functional Requirement: The car shall respond to any given input within half a second.
 
 &nbsp;
 
