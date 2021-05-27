@@ -5,7 +5,6 @@
 * [Dance Moves](https://github.com/DIT112-V21/group-12/wiki/Dance-moves)
 * [Tempo detection and synchronization](https://github.com/DIT112-V21/group-12/wiki/Tempo-detection-and-synchronization)
 
-***
 
 # Team Members
 * Karl Stahre (gusstahrka@student.gu.se)
