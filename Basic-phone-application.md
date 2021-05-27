@@ -1,22 +1,22 @@
 ## Functional Requirements
 
-Functional Requirement: The user shall be able to remote control the car from their phone.
+_**Functional Requirement**_: The user shall be able to remote control the car from their phone.
 
-Functional Requirement: The user shall be able to control the car in all its basic movement patterns (forward, backward, left, right).
+_**Functional Requirement**_: The user shall be able to control the car in all its basic movement patterns (forward, backward, left, right).
 
-Functional Requirement: The user shall be able to make the car move in different speeds.
+_**Functional Requirement**_: The user shall be able to make the car move in different speeds.
 
-Functional requirement: The user shall be able to make the car brake smoothly.
+_**Functional requirement**_: The user shall be able to make the car brake smoothly.
 
-Functional requirement: The user shall be able to steer the car incrementally in different angles.
+_**Functional requirement**_: The user shall be able to steer the car incrementally in different angles.
 
-Functional requirement: The user interface shall show the necessary information to view the current car status.
+_**Functional requirement**_: The user interface shall show the necessary information to view the current car status.
 
 &nbsp;
 
-Non-functional requirement: The app shall be compatible with android devices.
+_**Non-functional requirement**_: The app shall be compatible with android devices.
 
-Non-functional requirement: The app shall be easy to use for 90 % of smart phone users.
+_**Non-functional requirement**_: The app shall be easy to use for 90 % of smart phone users.
 
 &nbsp;
 
