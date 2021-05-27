@@ -1,17 +1,17 @@
 ## Requirements
-Functional Requirement: The car shall be able to drive forwards and backwards and turn to the left and to the right.
+**_Functional Requirement_**: The car shall be able to drive forwards and backwards and turn to the left and to the right.
 
-Functional Requirement: The car shall be able to drive forwards or backwards and turn left or right simultaneously.
+_**Functional Requirement**_: The car shall be able to drive forwards or backwards and turn left or right simultaneously.
 
-Functional Requirement: The car shall be able to move in different speeds.
+_**Functional Requirement**_: The car shall be able to move in different speeds.
 
-Functional Requirement: The car shall be able to brake smoothly.
+_**Functional Requirement**_: The car shall be able to brake smoothly.
 
-Functional Requirement: The car shall be able to steer incrementally in different angles.
+_**Functional Requirement**_: The car shall be able to steer incrementally in different angles.
 
 &nbsp;
 
-Non-Functional Requirement: The car shall respond to any given input within half a second.
+_**Non-Functional Requirement**_: The car shall respond to any given input within half a second.
 
 &nbsp;
 
