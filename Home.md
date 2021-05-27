@@ -3,7 +3,7 @@
 # Introduction
 Welcome to DanceCar- a fun application that was developed in order to let users remote control as well as dance with their SmartCar. DanceCar has two different use modes to alternate between Dance and Drive. In Drive mode the user can use our application to control the car and drive with four different speed, angle and braking alternatives so that they can choose the appropriate mode based on the surrounding environment. In Dance mode the user will be able to have the car perform dance moves accompanied by music which is provided via another application (Spotify). Alternatively, the user can also create new moves as the DanceCar records a driving sequence and stores it for later use. During any kind of dancing performance the user has the option to connect to spotify and play a song along with the dance.
 
- Here is our Readme file to get some detailed insight [README](https://github.com/DIT112-V21/group-12/blob/master/README.md)
+ Here is our [README](https://github.com/DIT112-V21/group-12/blob/master/README.md) file to get some detailed insight 
 
 # Features
 
