@@ -16,7 +16,7 @@ Functional requirement: The user interface shall show the necessary information 
 
 Non-functional requirement: The app shall be compatible with android devices.
 
-Non-functional requirement: The app shall be easy to use for most smart phone users.
+Non-functional requirement: The app shall be easy to use for 90 % of smart phone users.
 
 &nbsp;
 
